@@ -43,14 +43,14 @@ Samples are currently in **Spanish** (original). **English versions coming this 
 
 ## Services
 
-→ Full catalog with tiers and pricing: [SERVICES.md](./SERVICES.md)
+→ Full catalog: [SERVICES.md](./SERVICES.md)
 
-| Service | From | Deliverable |
+| Service | Price | Deliverable |
 |---|---|---|
-| **Rigorous Backtest** | **$100** | 10-page PDF + CSV + verdict |
-| **Strategy Audit** | **$150** | 12-page audit PDF + claimed vs clean |
-| **Portfolio Diagnostic** | **$150** | 13-page PDF: correlation + N_eff + Flex pass rate |
-| **Custom MT5 Bot** | **$300** | Bot + config + README + 30d support |
+| **Rigorous Backtest** | **$150** | 10-page PDF + CSV + signal code + verdict |
+| **Strategy Audit** | **$200** | 12-page audit PDF + JSON + claimed vs clean |
+| **Portfolio Diagnostic** | **$200** | 13-page PDF: correlation + N_eff + Flex pass rate |
+| **Custom MT5 Bot** | **$300** Python / **$330** MQL5 | Bot + config + README + 30d support |
 
 All 100% async. Payment in **USDT (Binance P2P)**. 50% upfront / 50% on delivery for orders > $150.
 
