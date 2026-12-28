@@ -1,57 +1,58 @@
+# AURUM-ML · Sample Reports
 
-# AURUM-ML · Services Catalog
+Quantitative analysis samples from AURUM-ML. Rigorous, honest backtests and forensic audits — even when the answer is "it doesn't work."
 
-All services are 100% async. Payment in **USDT (Binance P2P)**.  
-50% upfront / 50% on delivery for orders > $150.
-
-No magic bots. No signals. No "20% monthly" promises.
+**Author:** [@tequiladeveloperreal](https://github.com/tequiladeveloperreal) · X [@tequiladevv](https://x.com/tequiladevv) · Reddit [u/Tequiladev](https://www.reddit.com/user/Tequiladev/)
 
 ---
 
-## 1. Rigorous Backtest
+## Samples
 
-Test your strategy with a full robustness pipeline. Get an honest verdict.
+### 1. `sample_backtest_rsi30_70_XAUUSD.pdf`
+Classic RSI 30/70 on XAUUSD H1 — full pipeline:
+- IS (2008–2019) vs OOS (2020–2026)
+- Cost sensitivity x1/x2/x3
+- Regime analysis (bull/sideways/bear)
+- Monthly returns heatmap
+- **Verdict: INEFICIENTE** — PF 0.81, Sharpe −2.01, −139% total return, 0/19 positive years
 
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Basic** | **$100** | 3–5 days | 10-page PDF · IS/OOS split · cost sensitivity x1/x2/x3 · verdict (EFICIENTE/MARGINAL/INEFICIENTE) · CSV of all trades |
-| **Standard** | **$200** | 5–7 days | Everything in Basic + regime analysis (bull/sideways/bear) + monthly returns heatmap + red flags + recommendations + signal code |
-| **Premium** | **$350** | 7–10 days | Everything in Standard + MQL5 signal code + 30-day email support |
+### 2. `sample_audit_lookahead_bias.pdf`
+Forensic audit of a strategy claiming PF 11.92, WR 89.5%, +$626k:
+- Static code scan (lookahead patterns)
+- Clean re-run comparison
+- 4 critical findings, all lookahead bias
+- **Verdict: RECHAZADA** — clean version: PF 0.81, WR 36.9%
 
----
+### 3. `sample_portfolio_4bots.pdf`
+4-bot Forex portfolio (XAUUSD + EURUSD):
+- Correlation matrix (monthly + daily)
+- N_eff (effective bets): 3.65 / 4.0
+- Prop firm challenge simulation: 17/20 = 85% on Flex 50K
+- **Verdict: DIVERSIFICADO**
 
-## 2. Strategy Audit
-
-You already have a backtest or bot. I re-run it clean and compare claimed vs clean.
-
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Basic** | **$150** | 2–3 days | 12-page audit PDF · static code scan · clean re-run · claimed vs clean comparison · verdict (REJECTED/NEEDS WORK/OK) |
-| **Standard** | **$250** | 3–5 days | Everything in Basic + JSON output + methodology checklist + severity breakdown (CRITICAL/HIGH/MEDIUM) |
-| **Premium** | **$400** | 5–7 days | Everything in Standard + refactor recommendations + 30-day email support |
-
----
-
-## 3. Portfolio Diagnostic
-
-You run multiple bots/strategies. Find out if you're actually diversified.
-
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Basic** | **$150** | 4–5 days | 13-page PDF · correlation matrix (monthly + daily) · N_eff (effective bets) · combined drawdown |
-| **Standard** | **$250** | 5–7 days | Everything in Basic + prop firm challenge simulation (Flex 50K: target 10%, DD 4%/12%) · pass rate distribution |
-| **Premium** | **$400** | 7–10 days | Everything in Standard + allocation recommendations + 30-day email support |
+### 4. `sample_lead_magnet.pdf`
+Free mini-backtest sample (same pipeline, "Muestra Gratis" label).
 
 ---
 
-## 4. Custom MT5 Bot
+## Language
 
-A bot built for your strategy, running on MetaTrader 5.
+Samples are currently in **Spanish** (original). **English versions coming this week** — numbers and charts are language-independent.
 
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Express** | **$300** | 48–72 hours | Python + MT5 API · bot + config + README · 30-day email support |
-| **Premium** | **$500** | 5–10 days | Native MQL5 EA (.ex5) · bot + config + README · 30-day email support |
+---
+
+## Services
+
+→ Full catalog with tiers and pricing: [SERVICES.md](./SERVICES.md)
+
+| Service | From | Deliverable |
+|---|---|---|
+| **Rigorous Backtest** | **$100** | 10-page PDF + CSV + verdict |
+| **Strategy Audit** | **$150** | 12-page audit PDF + claimed vs clean |
+| **Portfolio Diagnostic** | **$150** | 13-page PDF: correlation + N_eff + Flex pass rate |
+| **Custom MT5 Bot** | **$300** | Bot + config + README + 30d support |
+
+All 100% async. Payment in **USDT (Binance P2P)**. 50% upfront / 50% on delivery for orders > $150.
 
 ---
 
@@ -64,12 +65,8 @@ A bot built for your strategy, running on MetaTrader 5.
 
 ---
 
-## Samples
-
-[aurum-ml-samples](https://github.com/tequiladeveloperreal/aurum-ml-samples)
-
----
-
 ## Disclaimer
 
-All services produce historical analysis, not promises of future returns. Not financial advice. Results may differ based on broker, spreads, slippage, and market conditions. The client assumes full responsibility for investment decisions.
+All samples are historical backtests, not promises of future returns. Not financial advice. Results may differ based on broker, spreads, slippage, and market conditions. The client assumes full responsibility for investment decisions.
+
+*AURUM-ML · Dec 2026*
