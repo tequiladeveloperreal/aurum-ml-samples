@@ -14,24 +14,24 @@ Classic RSI 30/70 on XAUUSD H1 — full pipeline:
 - Cost sensitivity x1/x2/x3
 - Regime analysis (bull/sideways/bear)
 - Monthly returns heatmap
-- **Verdict: INEFICIENTE** — PF 0.81, Sharpe −2.01, −139% total return, 0/19 positive years
+- **Verdict: INEFFICIENT** — PF 0.81, Sharpe −2.01, −139% total return, 0/19 positive years
 
 ### 2. `sample_audit_lookahead_bias.pdf`
 Forensic audit of a strategy claiming PF 11.92, WR 89.5%, +$626k:
 - Static code scan (lookahead patterns)
 - Clean re-run comparison
 - 4 critical findings, all lookahead bias
-- **Verdict: RECHAZADA** — clean version: PF 0.81, WR 36.9%
+- **Verdict: REJECTED** — clean version: PF 0.81, WR 36.9%
 
 ### 3. `sample_portfolio_4bots.pdf`
 4-bot Forex portfolio (XAUUSD + EURUSD):
 - Correlation matrix (monthly + daily)
 - N_eff (effective bets): 3.65 / 4.0
 - Prop firm challenge simulation: 17/20 = 85% on Flex 50K
-- **Verdict: DIVERSIFICADO**
+- **Verdict: DIVERSIFIED**
 
 ### 4. `sample_lead_magnet.pdf`
-Free mini-backtest sample (same pipeline, "Muestra Gratis" label).
+Free mini-backtest sample (same pipeline, "Free Sample" client label).
 
 ---
 
