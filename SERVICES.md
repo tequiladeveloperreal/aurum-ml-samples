@@ -7,42 +7,65 @@ No magic bots. No signals. No "20% monthly" promises.
 
 ---
 
-## 1. Rigorous Backtest
+## 1. Rigorous Backtest — **$150**
 
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Basic** | **$100** | 3–5 days | 10-page PDF · IS/OOS split · cost sensitivity x1/x2/x3 · verdict (EFFICIENT / MARGINAL / INEFFICIENT) · CSV of all trades |
-| **Standard** | **$200** | 5–7 days | Everything in Basic + regime analysis + monthly returns heatmap + red flags + recommendations + signal code |
-| **Premium** | **$330** | 7–10 days | Everything in Standard + MQL5 signal code + 30-day email support |
+Full robustness pipeline. Everything included.
+
+- 10-page PDF report
+- IS (in-sample) vs OOS (out-of-sample) split
+- Cost sensitivity x1 / x2 / x3
+- Regime analysis (bull / sideways / bear)
+- Monthly returns heatmap
+- Trade distribution stats (WR, expectancy, payoff, streaks)
+- Red flags + concrete recommendations
+- CSV of all trades
+- Signal code
+- Verdict: **EFFICIENT / MARGINAL / INEFFICIENT**
+
+**Delivery:** 5–7 days
 
 ---
 
-## 2. Strategy Audit
+## 2. Strategy Audit — **$200**
 
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Basic** | **$150** | 2–3 days | 12-page audit PDF · static code scan · clean re-run · claimed vs clean comparison · verdict (REJECTED / NEEDS WORK / OK) |
-| **Standard** | **$250** | 3–5 days | Everything in Basic + JSON output + methodology checklist + severity breakdown |
-| **Premium** | **$330** | 5–7 days | Everything in Standard + refactor recommendations + 30-day email support |
+Forensic audit of an existing backtest or bot. Claimed vs clean.
+
+- 12-page audit PDF
+- Static code scan (lookahead, overfit, cost patterns)
+- Clean re-run comparison
+- Findings by severity (CRITICAL / HIGH / MEDIUM)
+- JSON output
+- Methodology checklist
+- Verdict: **REJECTED / NEEDS WORK / OK**
+
+**Delivery:** 3–5 days
 
 ---
 
-## 3. Portfolio Diagnostic
+## 3. Portfolio Diagnostic — **$200**
 
-| Tier | Price | Delivery | What's included |
-|---|---|---|---|
-| **Basic** | **$150** | 4–5 days | 13-page PDF · correlation matrix (monthly + daily) · N_eff (effective bets) · combined drawdown |
-| **Standard** | **$250** | 5–7 days | Everything in Basic + prop firm challenge simulation (Flex 50K: target 10%, DD 4%/12%) · pass rate distribution |
-| **Premium** | **$330** | 7–10 days | Everything in Standard + allocation recommendations + 30-day email support |
+For multi-bot portfolios. Are you actually diversified?
+
+- 13-page PDF
+- Correlation matrix (monthly + daily)
+- N_eff (effective bets)
+- Combined drawdown
+- Prop firm challenge simulation (Flex 50K: target 10%, DD 4%/12%)
+- Pass rate distribution
+- Allocation recommendations
+
+**Delivery:** 5–7 days
 
 ---
 
 ## 4. Custom MT5 Bot
 
-| Tier | Price | Delivery | What's included |
+Built for your strategy, running on MetaTrader 5.
+
+| Stack | Price | Delivery | What's included |
 |---|---|---|---|
-| **Express** | **$300** | 48–72 hours | Python + MT5 API · bot + config + README · 30-day email support |
-| **Premium** | **$330** | 5–10 days | Native MQL5 EA (.ex5) · bot + config + README · 30-day email support |
+| **Python + MT5 API** | **$300** | 48–72 hours | Bot + config + README + 30-day email support |
+| **Native MQL5 EA (.ex5)** | **$330** | 5–10 days | Bot + config + README + 30-day email support |
 
 ---
 
@@ -63,4 +86,4 @@ No magic bots. No signals. No "20% monthly" promises.
 
 ## Disclaimer
 
-All services produce historical analysis, not promises of future returns. Not financial advice.
+All services produce historical analysis, not promises of future returns. Not financial advice. Results may differ based on broker, spreads, slippage, and market conditions. The client assumes full responsibility for investment decisions.
