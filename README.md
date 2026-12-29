@@ -9,6 +9,9 @@ Quantitative analysis samples from AURUM-ML. Rigorous, honest backtests and fore
 ## Samples
 
 ### 1. `sample_backtest_rsi30_70_XAUUSD.pdf`
+
+![preview](preview_backtest.png)
+
 Classic RSI 30/70 on XAUUSD H1 — full pipeline:
 - IS (2008–2019) vs OOS (2020–2026)
 - Cost sensitivity x1/x2/x3
@@ -17,6 +20,9 @@ Classic RSI 30/70 on XAUUSD H1 — full pipeline:
 - **Verdict: INEFFICIENT** — PF 0.81, Sharpe −2.01, −139% total return, 0/19 positive years
 
 ### 2. `sample_audit_lookahead_bias.pdf`
+
+![preview](preview_audit.png)
+
 Forensic audit of a strategy claiming PF 11.92, WR 89.5%, +$626k:
 - Static code scan (lookahead patterns)
 - Clean re-run comparison
@@ -24,6 +30,9 @@ Forensic audit of a strategy claiming PF 11.92, WR 89.5%, +$626k:
 - **Verdict: REJECTED** — clean version: PF 0.81, WR 36.9%
 
 ### 3. `sample_portfolio_4bots.pdf`
+
+![preview](preview_portfolio.png)
+
 4-bot Forex portfolio (XAUUSD + EURUSD):
 - Correlation matrix (monthly + daily)
 - N_eff (effective bets): 3.65 / 4.0
@@ -31,13 +40,13 @@ Forensic audit of a strategy claiming PF 11.92, WR 89.5%, +$626k:
 - **Verdict: DIVERSIFIED**
 
 ### 4. `sample_lead_magnet.pdf`
-Free mini-backtest sample (same pipeline, "Free Sample" client label).
+Free mini-backtest sample (same pipeline).
 
 ---
 
 ## Language
 
-Samples are currently in **Spanish** (original). **English versions coming this week** — numbers and charts are language-independent.
+English samples in root. Spanish originals in [`/es/`](./es/).
 
 ---
 
