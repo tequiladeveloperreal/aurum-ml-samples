@@ -1,4 +1,5 @@
 # AURUM-ML · Sample Reports
+> **Copyright © 2026 AURUM-ML. All rights reserved.** Samples are for demonstration only — no redistribution, no commercial reuse. See [LICENSE](./LICENSE).
 
 Quantitative analysis samples from AURUM-ML. Rigorous, honest backtests and forensic audits — even when the answer is "it doesn't work."
 
