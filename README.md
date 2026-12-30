@@ -39,11 +39,7 @@ Forensic audit of a strategy claiming PF 11.92, WR 89.5%, +$626k:
 - N_eff (effective bets): 3.65 / 4.0
 - Prop firm challenge simulation: 17/20 = 85% on Flex 50K
 - **Verdict: DIVERSIFIED**
-
-### 4. `sample_lead_magnet.pdf`
-Free mini-backtest sample (same pipeline).
-
----
+- 
 
 ## Language
 
